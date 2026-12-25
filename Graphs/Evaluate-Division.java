@@ -13,7 +13,7 @@ class Solution {
               map.putIfAbsent(two,new HashMap<>());
               map.get(two).put(one,1.0/temp);
         }
-        //3.processing
+        //3.processing queries
     double[] ans = new double[queries.size()];
     for(int i=0; i<queries.size();i++){
         String src = queries.get(i).get(0);
